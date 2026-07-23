@@ -27,18 +27,12 @@ export const certificationsPlaceholder: CertificationItem[] = [
     certificateFile: "/images/certificates/Accenture UI-UX Certificate.pdf",
   },
   {
-    id: "tce-devops",
-    title: "DevOps Course (Docker, Kubernetes)",
-    provider: "TCE",
-    completedAt: "April 2025",
-    iconKey: "siDocker",
-  },
-  {
     id: "infosys-software-engineering",
     title: "Software Engineering",
     provider: "Infosys Springboard",
     completedAt: "March 2025",
     iconKey: "siCoursera",
+    certificateFile: "/images/certificates/Software Engineering Certificate.pdf",
   },
   {
     id: "infosys-database-sql",

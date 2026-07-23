@@ -51,8 +51,15 @@ export function ProjectCaseStudyView({
   galleryImages,
 }: ProjectCaseStudyViewProps) {
   const isCloudProject = project.slug === "cloud-native-deployment";
-  const showChallenges = !isCloudProject && project.challengesSolutions.length > 0;
-  const showLearnings = !isCloudProject && project.learnings.length > 0;
+  const showArchitecture = project.showArchitecture ?? true;
+  const showChallenges =
+    (project.showChallenges ?? true) &&
+    !isCloudProject &&
+    project.challengesSolutions.length > 0;
+  const showLearnings =
+    (project.showLearnings ?? true) &&
+    !isCloudProject &&
+    project.learnings.length > 0;
   const repoUrl = project.detailRepoUrl;
 
   return (
@@ -109,28 +116,30 @@ export function ProjectCaseStudyView({
           </p>
         </GlassSection>
 
-        <GlassSection title="Architecture" delay={0.04}>
-          {isCloudProject && project.architectureSummary ? (
-            <p className="max-w-3xl text-[1.0625rem] leading-[1.8] text-muted">
-              {project.architectureSummary}
-            </p>
-          ) : project.architecture.type === "flow" ? (
-            <ArchitectureFlowDiagram
-              nodes={project.architecture.nodes}
-              accent={getArchitectureAccent(project.slug)}
-            />
-          ) : (
-            <div className="overflow-hidden rounded-xl border border-border-subtle/80 bg-black/20">
-              <div className="relative aspect-[16/10] sm:aspect-[16/9]">
-                <ProjectDiagramView
-                  diagram={project.architecture.diagram}
-                  compact={false}
-                  animated
-                />
+        {showArchitecture && (
+          <GlassSection title="Architecture" delay={0.04}>
+            {isCloudProject && project.architectureSummary ? (
+              <p className="max-w-3xl text-[1.0625rem] leading-[1.8] text-muted">
+                {project.architectureSummary}
+              </p>
+            ) : project.architecture.type === "flow" ? (
+              <ArchitectureFlowDiagram
+                nodes={project.architecture.nodes}
+                accent={getArchitectureAccent(project.slug)}
+              />
+            ) : (
+              <div className="overflow-hidden rounded-xl border border-border-subtle/80 bg-black/20">
+                <div className="relative aspect-[16/10] sm:aspect-[16/9]">
+                  <ProjectDiagramView
+                    diagram={project.architecture.diagram}
+                    compact={false}
+                    animated
+                  />
+                </div>
               </div>
-            </div>
-          )}
-        </GlassSection>
+            )}
+          </GlassSection>
+        )}
 
         {isCloudProject && (
           <GlassSection title="CI/CD Pipeline" delay={0.06}>
@@ -144,7 +153,7 @@ export function ProjectCaseStudyView({
 
         {project.showGallery && galleryImages.length > 0 && (
           <Reveal delay={0.08} className="section-stack">
-            <h2 className="heading-md">Image Gallery</h2>
+            <h2 className="heading-md">Output</h2>
             <div className="mt-6">
               <ProjectImageCarousel images={galleryImages} />
             </div>

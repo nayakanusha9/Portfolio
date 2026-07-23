@@ -58,11 +58,21 @@ export type ProjectChallengeSolution = {
   solution: string;
 };
 
+export type ProjectGalleryImage = {
+  src: string;
+  alt: string;
+  caption: string;
+};
+
 export type ProjectCaseStudy = ProjectListItem & {
   heroTitleLines: string[];
   galleryFolder?: string;
+  galleryImages?: ProjectGalleryImage[];
   showGallery: boolean;
   showGitHub: boolean;
+  showArchitecture?: boolean;
+  showChallenges?: boolean;
+  showLearnings?: boolean;
   detailRepoUrl?: string;
   overview: string;
   challengesSolutions: ProjectChallengeSolution[];

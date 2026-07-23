@@ -18,32 +18,42 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
       "bg-[radial-gradient(ellipse_at_35%_25%,rgba(45,212,191,0.35),transparent_58%)]",
     featured: true,
     showGallery: true,
-    showGitHub: false,
-    galleryFolder: "/images/projects/arthomax",
+    showGitHub: true,
+    showArchitecture: true,
+    showChallenges: false,
+    showLearnings: false,
+    // detailRepoUrl: "https://github.com/nayakanusha9/EMR_App.git",
+    galleryImages: [
+      {
+        src: "/images/projects/arthomax/login.png",
+        alt: "ArthoMax EMR — Login",
+        caption: "Login",
+      },
+      {
+        src: "/images/projects/arthomax/dashboard.png",
+        alt: "ArthoMax EMR — Dashboard",
+        caption: "Dashboard",
+      },
+      {
+        src: "/images/projects/arthomax/Appointment Form.png",
+        alt: "ArthoMax EMR — Appointment Form",
+        caption: "Appointment Form",
+      },
+      {
+        src: "/images/projects/arthomax/Patients.png",
+        alt: "ArthoMax EMR — Patients",
+        caption: "Patients",
+      },
+      {
+        src: "/images/projects/arthomax/Clinical Search.png",
+        alt: "ArthoMax EMR — Clinical Search",
+        caption: "Clinical Search",
+      },
+    ],
     overview:
       "ArthoMax EMR unifies patient records, appointments, and clinic workflows in one secure platform. Built with FastAPI, PostgreSQL, and React, it delivers role-aware access across web and Android.",
-    challengesSolutions: [
-      {
-        challenge: "Designing secure role-based access for doctors and receptionists.",
-        solution:
-          "Implemented JWT authentication with role-aware API guards and separate dashboard views per role.",
-      },
-      {
-        challenge: "Shipping one codebase to web and Android without duplicating UI logic.",
-        solution:
-          "Used Capacitor to bridge the React web app into a native Android client with shared components.",
-      },
-      {
-        challenge: "Modeling complex EMR relationships in PostgreSQL.",
-        solution:
-          "Structured normalized schemas for patients, appointments, and follow-ups with SQLAlchemy ORM.",
-      },
-    ],
-    learnings: [
-      "End-to-end ownership from database design to cross-platform deployment.",
-      "How to balance healthcare UX clarity with strict API authorization.",
-      "Deploying multi-service apps across Render, Vercel, and Supabase.",
-    ],
+    challengesSolutions: [],
+    learnings: [],
     architecture: {
       type: "flow",
       nodes: [
@@ -145,31 +155,30 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
     featured: true,
     showGallery: true,
     showGitHub: false,
-    galleryFolder: "/images/projects/ai-traffic",
+    showArchitecture: false,
+    showChallenges: false,
+    showLearnings: false,
+    galleryImages: [
+      {
+        src: "/images/projects/ai-traffic/landing-page.png",
+        alt: "AI Traffic Management — Live Traffic Dashboard",
+        caption: "Live Traffic Dashboard",
+      },
+      {
+        src: "/images/projects/ai-traffic/hero-result.png",
+        alt: "AI Traffic Management — Result Obtained",
+        caption: "Result Obtained",
+      },
+      {
+        src: "/images/projects/ai-traffic/dashboard.png",
+        alt: "AI Traffic Management — Dashboard",
+        caption: "Dashboard",
+      },
+    ],
     overview:
       "Real-time traffic monitoring system that processes video feeds for lane-wise vehicle detection and congestion analysis. Combines YOLO-based computer vision with a Flask dashboard for actionable insights.",
-    challengesSolutions: [
-      {
-        challenge: "Detecting vehicles accurately across multiple lanes in live video.",
-        solution:
-          "Built a YOLO-based detection pipeline with lane attribution and per-lane vehicle counting.",
-      },
-      {
-        challenge: "Turning raw detections into usable congestion metrics.",
-        solution:
-          "Mapped detection output to congestion levels and exposed analytics through a Flask API.",
-      },
-      {
-        challenge: "Presenting live results in an intuitive monitoring interface.",
-        solution:
-          "Developed an interactive dashboard with HTML, CSS, and JavaScript for real-time visualization.",
-      },
-    ],
-    learnings: [
-      "End-to-end ML workflow from video input to dashboard output.",
-      "Balancing detection accuracy with real-time processing constraints.",
-      "Translating computer vision output into operator-friendly traffic insights.",
-    ],
+    challengesSolutions: [],
+    learnings: [],
     architecture: {
       type: "diagram",
       diagram: "ai-pipeline",

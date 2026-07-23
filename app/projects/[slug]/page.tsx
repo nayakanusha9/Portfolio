@@ -38,9 +38,10 @@ export default async function ProjectCaseStudyPage({ params }: ProjectPageProps)
   }
 
   const galleryImages =
-    project.showGallery && project.galleryFolder
+    project.galleryImages ??
+    (project.showGallery && project.galleryFolder
       ? getProjectGalleryImages(project.galleryFolder, project.heroTitleLines[0])
-      : [];
+      : []);
 
   return (
     <ProjectCaseStudyView project={project} galleryImages={galleryImages} />
