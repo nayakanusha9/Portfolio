@@ -22,7 +22,7 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
     showArchitecture: true,
     showChallenges: false,
     showLearnings: false,
-    // detailRepoUrl: "https://github.com/nayakanusha9/EMR_App.git",
+    detailRepoUrl: "https://github.com/nayakanusha9/EMR_App.git",
     galleryImages: [
       {
         src: "/images/projects/arthomax/Login.png",
