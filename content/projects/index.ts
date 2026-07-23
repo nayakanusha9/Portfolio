@@ -25,27 +25,27 @@ export const projectCaseStudies: ProjectCaseStudy[] = [
     detailRepoUrl: "https://github.com/nayakanusha9/EMR_App.git",
     galleryImages: [
       {
-        src: "/images/projects/arthomax/Login.png",
+        src: "/images/projects/arthomax/login.png",
         alt: "ArthoMax EMR — Login",
         caption: "Login Page",
       },
       {
-        src: "/images/projects/arthomax/Dashboard.png",
+        src: "/images/projects/arthomax/dashboard.png",
         alt: "ArthoMax EMR — Dashboard",
         caption: "Dashboard",
       },
       {
-        src: "/images/projects/arthomax/Appointment Form.png",
+        src: "/images/projects/arthomax/appointment-form.png",
         alt: "ArthoMax EMR — Appointment Form",
         caption: "Appointment Form",
       },
       {
-        src: "/images/projects/arthomax/Patient Details.png",
+        src: "/images/projects/arthomax/patient-details.png",
         alt: "ArthoMax EMR — Patients",
         caption: "Patient Details",
       },
       {
-        src: "/images/projects/arthomax/Clinical Search.png",
+        src: "/images/projects/arthomax/clinical-search.png",
         alt: "ArthoMax EMR — Clinical Search",
         caption: "Clinical Search",
       },
